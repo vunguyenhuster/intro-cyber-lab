@@ -1,0 +1,101 @@
+﻿PowerShell — final test run
+Date: 2026-12-20 Asia/Bangkok
+Command: 
+& 'E:\Downloads\starter-code-inspect\project2\.venv\Scripts\python.exe' win_test_runner.py
+
+python.exe : test_01_import_certificate (test_messenger.TestFramework.test_01_import_certificate)
+At line:1 char:129
++ ... ew($false); & 'E:\Downloads\starter-code-inspect\project2\.venv\Scrip ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_01_import_...rt_certificate):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Test: Alice successfully received Bob's certificate ... ok
+test_02_gen_encrypted_message (test_messenger.TestFramework.test_02_gen_encrypted_message)
+Test: Alice successfully sent a message ... ok
+test_03_receive_encrypted_message (test_messenger.TestFramework.test_03_receive_encrypted_message)
+Test: Bob successfully decrypted message ... ok
+test_04_conversation (test_messenger.TestFramework.test_04_conversation)
+Test: Alice and Bob can have a conversation ... ok
+test_05_government_can_decrypt (test_messenger.TestFramework.test_05_government_can_decrypt)
+Test: Government can decrypt message from Alice to Bob ... ok
+test_06_invalid_certificates_are_rejected (test_messenger.TestFramework.test_06_invalid_certificates_are_rejected)
+Test: Invalid certificates are rejected ... ok
+test_07_message_replay_attack_detected (test_messenger.TestFramework.test_07_message_replay_attack_detected)
+Test: Message replay attacks are detected ... ok
+test_08_alice_reject_messages_not_intended_recipient 
+(test_messenger.TestFramework.test_08_alice_reject_messages_not_intended_recipient)
+Test: Alice rejects messages where she is not the intended recipient ... ok
+test_09_alice_send_bob_stream_messages_with_no_response 
+(test_messenger.TestFramework.test_09_alice_send_bob_stream_messages_with_no_response)
+Test: Alice can send Bob several messages with no response ... ok
+test_10_alice_send_bob_stream_messages_with_infrequent_response 
+(test_messenger.TestFramework.test_10_alice_send_bob_stream_messages_with_infrequent_response)
+Test: Alice can send Bob several messages with infrequent response ... ok
+test_11_alice_receive_multiple_certificates (test_messenger.TestFramework.test_11_alice_receive_multiple_certificates)
+Test: Alice can receive several certificates ... ok
+test_12_alice_send_messages_multiple_parties 
+(test_messenger.TestFramework.test_12_alice_send_messages_multiple_parties)
+Test: Alice can send messages to several people ... ok
+test_13_alice_receive_messages_multiple_parties 
+(test_messenger.TestFramework.test_13_alice_receive_messages_multiple_parties)
+Test: Alice can receive messages from several people ... ok
+test_14_alice_initiate_convo_as_first_sender_another_as_first_receiver 
+(test_messenger.TestFramework.test_14_alice_initiate_convo_as_first_sender_another_as_first_receiver)
+Test: Alice can start a convo and can receive a convo ... ok
+test_15_alice_can_have_multiple_simultaneous_convos 
+(test_messenger.TestFramework.test_15_alice_can_have_multiple_simultaneous_convos)
+Test: Alice can have several simultaneous conversations ... ok
+test_16_gov_can_decrypt_simultaneous_convos (test_messenger.TestFramework.test_16_gov_can_decrypt_simultaneous_convos)
+Test: Government can decrypt several simultaneous conversations ... ok
+test_17_handles_shuffled_messages_in_single_stream 
+(test_messenger.TestFramework.test_17_handles_shuffled_messages_in_single_stream)
+EXTRA CREDIT ... ok
+test_18_handles_where_shuffling_occurs_around_DH_ratchet_steps 
+(test_messenger.TestFramework.test_18_handles_where_shuffling_occurs_around_DH_ratchet_steps)
+EXTRA CREDIT ... ok
+
+----------------------------------------------------------------------
+
+1) Test passed: Alice successfully received Bob's certificate.
+
+2) Test passed: Alice successfully sent a message.
+
+3) Test passed: Bob successfully decrypted message.
+
+4) Test passed: Alice and Bob can have a conversation.
+
+5) Test passed: Government can decrypt message from Alice to Bob.
+
+6) Test passed: Invalid certificates are rejected.
+
+7) Test passed: Message replay attacks are detected.
+
+8) Test passed: Alice rejects messages where she is not the intended recipient.
+
+9) Test passed: Alice can send Bob several messages with no response.
+
+10) Test passed: Alice can send Bob several messages with infrequent response.
+
+11) Test passed: Alice can receive several certificates.
+
+12) Test passed: Alice can send messages to several people.
+
+13) Test passed: Alice can receive messages from several people.
+
+14) Test passed: Alice can start a convo and can receive a convo.
+
+15) Test passed: Alice can have several simultaneous conversations.
+
+16) Test passed: Government can decrypt several simultaneous conversations.
+
+----------------------------------------------------------------------
+
+17) EXTRA CREDIT -- Test passed: Bob can handle shuffled messages.
+
+18) EXTRA CREDIT -- Test passed: Handles messages where shuffling occurs around DH ratchet steps.
+Ran 18 tests in 0.985s
+
+OK
+
+Runner exit code: 0
